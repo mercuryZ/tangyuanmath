@@ -21,7 +21,8 @@ const today = new Date().toISOString().slice(0, 10);
 function locToFile(loc) {
   let p = loc.replace(/^https:\/\/tangyuanmath\.com/, '');
   if (p === '' || p === '/') return 'index.html';
-  p = p.replace(/\/$/, '');
+  // 去掉首尾斜杠：带前导斜杠的路径会让 git 报 fatal: Invalid path，导致全部回退到今天
+  p = p.replace(/^\/+|\/+$/g, '');
   return p + '/index.html';
 }
 
@@ -39,7 +40,7 @@ let updated = 0, added = 0;
 xml = xml.replace(/<url>([\s\S]*?)<\/url>/g, (block, inner) => {
   const loc = (inner.match(/<loc>([^<]*)<\/loc>/) || [])[1];
   if (!loc) return block;
-  const d = forceDate || gitDate(locToFile(loc));
+  const d = forceDate || gitDate(path.join('public', locToFile(loc)));
   if (inner.includes('<lastmod>')) {
     updated++;
     return block.replace(/<lastmod>[^<]*<\/lastmod>/, '<lastmod>' + d + '</lastmod>');
