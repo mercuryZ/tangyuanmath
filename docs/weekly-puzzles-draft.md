@@ -11,7 +11,7 @@
 >
 > 全部题目数值都已验算。难度与第 1 期相当：小学中高年级，重思路轻计算。
 >
-> **进度**：第 1 期 `chicken-rabbit`（2026-11-17）、第 2 期 `bikes-and-trikes`（2026-11-25，用下面第 1 题）已上线。下一期从下面第 2 题（蜘蛛与甲虫）起，做完的在题目前记一行「已发布」。 
+> **进度**：第 1 期 `chicken-rabbit`（2026-11-17）、第 2 期 `bikes-and-trikes`（2026-11-25，用下面第 1 题）、第 3 期 `spiders-and-beetles`（2026-12-10，用下面第 2 题）已上线。下一期从下面第 3 题（蜗牛爬井）起，做完的在题目前记一行「已发布」。 
 
 
 ---
@@ -27,7 +27,7 @@
 - **提示 2**：把一辆自行车换成三轮车，轮子多几个？
 - **data-config inputs**：自行车（辆）=6，三轮车（辆）=3 / Bicycles=6, Tricycles=3
 
-## 2. 蜘蛛与甲虫：比比谁的腿多
+## 2. 蜘蛛与甲虫：比比谁的腿多 — ✅ 已发布（第 3 期，slug `spiders-and-beetles`，2026-12-10）
 - **slug 建议**：`spiders-and-beetles`
 - **中文题面**：草丛里有蜘蛛和甲虫共 21 只。蜘蛛有 8 条腿，甲虫有 6 条腿，一共 146 条腿。蜘蛛和甲虫各有几只？
 - **English**: In the garden there are spiders and beetles — 21 bugs in all. Spiders have 8 legs and beetles have 6, making 146 legs altogether. How many spiders and how many beetles?
