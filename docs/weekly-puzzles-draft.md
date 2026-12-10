@@ -11,7 +11,7 @@
 >
 > 全部题目数值都已验算。难度与第 1 期相当：小学中高年级，重思路轻计算。
 >
-> **进度**：第 1 期 `chicken-rabbit`（2026-11-17）、第 2 期 `bikes-and-trikes`（2026-11-25，用下面第 1 题）已上线。下一期从下面第 2 题（蜘蛛与甲虫）起，做完的在题目前记一行「已发布」。 
+> **进度**：第 1 期 `chicken-rabbit`（2026-11-17）、第 2 期 `bikes-and-trikes`（2026-11-25，用下面第 1 题）、第 3 期 `snail-in-the-well`（2026-12-10，用下面第 3 题）已上线。原定第 3 期的蜘蛛与甲虫（下面第 2 题）已制作但暂缓发布，页面存档在 `docs/held-weekly-puzzles/spiders-and-beetles/`，恢复发布时复制回 public/ 并重走一遍同步流程。下一期从下面第 4 题（锯木头）起，做完的在题目前记一行「已发布」。 
 
 
 ---
@@ -27,7 +27,8 @@
 - **提示 2**：把一辆自行车换成三轮车，轮子多几个？
 - **data-config inputs**：自行车（辆）=6，三轮车（辆）=3 / Bicycles=6, Tricycles=3
 
-## 2. 蜘蛛与甲虫：比比谁的腿多
+## 2. 蜘蛛与甲虫：比比谁的腿多 — 🗂 已制作、暂缓发布（页面存档在 `docs/held-weekly-puzzles/spiders-and-beetles/`）
+- 2026-12-10 曾按第 3 期做好（提交 eba812d），当天决定先发蜗牛爬井，已 revert（097e249）。恢复发布时：把 `en-index.html` / `zh-index.html` 复制回 `public/{en,zh}/weekly-puzzle/spiders-and-beetles/index.html`、SVG 回 `public/img/weekly-puzzle/`，再按开头流程重做 9 处同步；届时正文措辞要核对（开头「第 X 期」编号、For Parents 对前几期的回顾、结尾指向「下一期」等）。
 - **slug 建议**：`spiders-and-beetles`
 - **中文题面**：草丛里有蜘蛛和甲虫共 21 只。蜘蛛有 8 条腿，甲虫有 6 条腿，一共 146 条腿。蜘蛛和甲虫各有几只？
 - **English**: In the garden there are spiders and beetles — 21 bugs in all. Spiders have 8 legs and beetles have 6, making 146 legs altogether. How many spiders and how many beetles?
@@ -38,7 +39,7 @@
 - **提示 2**：把一只甲虫换成蜘蛛，腿多几条？
 - **data-config inputs**：蜘蛛（只）=10，甲虫（只）=11 / Spiders=10, Beetles=11
 
-## 3. 蜗牛爬井（经典陷阱题）
+## 3. 蜗牛爬井（经典陷阱题）— ✅ 已发布（第 3 期，slug `snail-in-the-well`，2026-12-10）
 - **slug 建议**：`snail-in-the-well`
 - **中文题面**：一只蜗牛掉进 10 米深的井里。白天它往上爬 3 米，晚上睡着后会往下滑 2 米。照这样，它第几天能爬出井口？
 - **English** (localized): A snail fell into a well 10 feet deep. Every day it climbs up 3 feet; every night while sleeping it slides back 2 feet. On which day does it get out?

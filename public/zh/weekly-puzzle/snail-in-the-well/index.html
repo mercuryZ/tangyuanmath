@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>每周趣题第 3 期：蜗牛爬井 — 汤圆数学</title>
+<meta name="description" content="白天爬 3 米、晚上滑 2 米——蜗牛第几天爬出 10 米深的井？一道流传千年的经典陷阱题：分步提示、爬高记录表、「最后一天」的关键转折，答对点亮小星星。">
+<meta name="keywords" content="蜗牛爬井, 蜗牛爬井问题, 经典数学陷阱题, 小学数学趣题, 每周趣题, 数学思维训练, 找规律, 周期问题, 小学奥数入门, 汤圆数学">
+<link rel="canonical" href="https://tangyuanmath.com/zh/weekly-puzzle/snail-in-the-well/">
+<link rel="alternate" hreflang="en" href="https://tangyuanmath.com/en/weekly-puzzle/snail-in-the-well/">
+<link rel="alternate" hreflang="zh" href="https://tangyuanmath.com/zh/weekly-puzzle/snail-in-the-well/">
+<link rel="icon" href="/img/logo_small.png">
+<link rel="stylesheet" href="/css/site.css?v=20261127b">
+<link rel="stylesheet" href="/css/auth-modal.css?v=20261127a">
+<link rel="stylesheet" href="/css/puzzle.css?v=20261125a">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "@id": "https://tangyuanmath.com/zh/weekly-puzzle/snail-in-the-well/#breadcrumb",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "首页", "item": "https://tangyuanmath.com/zh/"},
+    {"@type": "ListItem", "position": 2, "name": "每周趣题", "item": "https://tangyuanmath.com/zh/weekly-puzzle/"},
+    {"@type": "ListItem", "position": 3, "name": "第 3 期：蜗牛爬井"}
+  ]
+}
+</script>
+<meta property="og:title" content="每周趣题第 3 期：蜗牛爬井 — 汤圆数学">
+<meta property="og:description" content="白天爬 3 米、晚上滑 2 米——蜗牛第几天爬出 10 米深的井？一道流传千年的经典陷阱题：分步提示、爬高记录表、「最后一天」的关键转折，答对点亮小星星。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tangyuanmath.com/zh/weekly-puzzle/snail-in-the-well/">
+<meta property="og:site_name" content="Tangyuan Math">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://tangyuanmath.com/img/tangyuan_web.png">
+<meta property="og:image:width" content="480">
+<meta property="og:image:height" content="480">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="每周趣题第 3 期：蜗牛爬井 — 汤圆数学">
+<meta name="twitter:description" content="白天爬 3 米、晚上滑 2 米——蜗牛第几天爬出 10 米深的井？一道流传千年的经典陷阱题：分步提示、爬高记录表、「最后一天」的关键转折，答对点亮小星星。">
+<meta name="twitter:image" content="https://tangyuanmath.com/img/tangyuan_web.png">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/zh/"><img src="/img/logo_small.png" alt="汤圆数学 Logo"><b>汤圆数学</b></a>
+    <nav class="site-nav" aria-label="主导航">
+      <a class="play-cta" href="/play/"><svg class="ico" aria-hidden="true"><use href="/img/icons.svg?v=20261106a#ico-play-solid"/></svg> 开始玩</a>
+      <details class="nav-drawer">
+        <summary aria-label="菜单"><span class="nav-toggle-bars" aria-hidden="true"></span></summary>
+        <div class="nav-links">
+          <div class="nav-sub">
+            <a class="nav-sub-trigger" href="/zh/learn/">启蒙课<svg class="nav-caret" aria-hidden="true" viewBox="0 0 12 8"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <div class="nav-sub-panel">
+              <a href="/zh/learn/">从零开始教乘法</a>
+              <a href="/zh/weekly-puzzle/" aria-current="page">每周趣题</a>
+            </div>
+          </div>
+          <a href="/zh/tips/">速算秘籍</a>
+          <a href="/zh/worksheets/">练习卷</a>
+          <a href="/zh/pricing/">定价</a>
+          <a href="/zh/blog/">博客</a>
+          <a href="/zh/about/">关于</a>
+          <a class="lang-switch" href="/en/weekly-puzzle/snail-in-the-well/" hreflang="en" lang="en" aria-label="EN" title="EN"><svg class="ico" aria-hidden="true"><use href="/img/icons.svg#ico-globe"/></svg><span class="lang-name">EN</span></a>
+          <a href="/account/">家长中心</a>
+        </div>
+      </details>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="block post-page">
+    <p class="post-back"><a class="back-btn" href="/zh/weekly-puzzle/"><span class="back-avatar" aria-hidden="true"><img src="/img/tangyuan_small.png" alt=""></span><span class="back-arrow" aria-hidden="true">←</span>跟着汤圆回每周趣题</a></p>
+    <h1 class="post-title">蜗牛爬井</h1>
+    <p class="post-subtitle">一只蜗牛掉进了深井里。白天往上爬，晚上往下滑——它到底第几天才能爬到井口？</p>
+    <p class="post-meta"><span class="post-chip">每周趣题 · 第 3 期</span><time datetime="2026-12-10">2026 年 12 月 10 日</time></p>
+
+    <div class="prose">
+      <p>这是<a href="/zh/weekly-puzzle/">每周趣题</a>的第 3 期。前两期我们一直在玩「假设交换」——数鸡兔的脚、数自行车的轮子。这一期换个口味：<b>一道流传了很久很久的经典陷阱题。</b>这次不用交换任何东西，但有一口「坑」正等着你——它可是让无数大人栽过跟头的。读题的时候，请一定慢一点。</p>
+
+      <h2>题目</h2>
+
+      <p>一只蜗牛掉进一口 <b>10 米</b>深的井里。白天它往上爬 <b>3 米</b>；晚上睡着了，会往下滑 <b>2 米</b>。</p>
+
+      <div class="math-block">10 米深的井 · 白天 +3，晚上 −2 —— 蜗牛第几天爬出井口？</div>
+
+      <p>两条规则先说清楚：蜗牛只在白天往上爬；到了晚上，只有还在井里才会下滑。它一碰到井口就算爬出来了——<b>出来了就是出来了</b>，不会再掉回去。</p>
+
+      <h2>想一想，再动手</h2>
+
+      <p>先别急着看答案。卡住了也没关系，每点开一条提示，就离答案近一步：</p>
+
+      <details class="pz-hint">
+        <summary>提示一：一个完整的「白天 + 晚上」，蜗牛真正升高了几米？</summary>
+        <div class="pz-hint-body">白天爬 3 米、晚上滑 2 米：一个昼夜下来，净升高 3 − 2 = 1 米。那么 7 天 7 夜之后，它在几米处？数一数：7 米。</div>
+      </details>
+      <details class="pz-hint">
+        <summary>提示二：等等——只有还在井里，晚上才会下滑……</summary>
+        <div class="pz-hint-body">第 8 天开始时，蜗牛在 7 米处。太阳升起来了，它往上爬 3 米——爬到了哪里？当天晚上的「下滑」，还有机会发生吗？</div>
+      </details>
+
+      <div data-widget="puzzle-answer" data-config='{
+        "puzzleId": "snail-in-the-well",
+        "formTitle": "轮到你了：输入答案",
+        "inputs": [
+          {"label": "第几天爬出", "answer": 8}
+        ],
+        "checkText": "检查答案",
+        "retryText": "还没有全对，再想一想。卡住了就点开上面的提示。",
+        "successText": "答对啦！这颗小星星送给你！",
+        "againText": "这道题你已经点亮过小星星啦，可以再试一遍。",
+        "reveal": "answer-solution"
+      }'></div>
+
+      <details class="pz-hint" id="answer-solution">
+        <summary>完整解析（先自己想，再看这里）</summary>
+        <div class="pz-hint-body">
+          <h3>解法一：画一张爬高记录表</h3>
+          <p>把蜗牛每天开始时的高度、傍晚爬到的高度、夜里滑回的高度一行一行记下来：</p>
+          <div class="table-scroll">
+            <table class="practice-table">
+              <thead>
+                <tr><th scope="col">第几天</th><th scope="col">这天开始时在</th><th scope="col">白天爬到</th><th scope="col">晚上滑回</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1</td><td>0 米</td><td>3 米</td><td>1 米</td></tr>
+                <tr><td>2</td><td>1 米</td><td>4 米</td><td>2 米</td></tr>
+                <tr><td>3</td><td>2 米</td><td>5 米</td><td>3 米</td></tr>
+                <tr><td>……</td><td>……</td><td>……</td><td>……</td></tr>
+                <tr><td>7</td><td>6 米</td><td>9 米</td><td>7 米</td></tr>
+                <tr><td>8</td><td>7 米</td><td><strong>10 米 ✓ 出井啦！</strong></td><td>—</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>解法二：抓「净升高」，盯住最后一天</h3>
+          <p>每个昼夜净升高 3 − 2 = 1 米，所以 7 天 7 夜之后，蜗牛在 7 米处。如果一直这么除下去——10 ÷ 1——你会猜 10 天。但关键转折来了：<b>最后一天不一样。</b>第 8 天白天，蜗牛从 7 米出发爬 3 米，正好 10 米——到井口了！它已经出井，晚上的下滑根本不会发生，因为已经没有井让它滑了。</p>
+          <div class="math-block">7 × (3 − 2) = 7（第 7 夜结束时）；第 8 天：7 + 3 = 10 → 爬出 ✓</div>
+          <h3>验算</h3>
+          <div class="math-block">第 7 天夜里：9 − 2 = 7；第 8 天白天：7 + 3 = 10 = 井口 ✓（当晚不再下滑——它已经在外面啦！）</div>
+          <p>所以蜗牛在第 <b>8</b> 天爬出井口。不是 10 天，也不是 9 天——陷阱就设在「忘了最后一天的爬升不会被撤销」。</p>
+        </div>
+      </details>
+
+      <h2>给家长的话</h2>
+
+      <p>这一期是另一种经典：不是「换壳复习」，而是<b>陷阱题</b>。最常见的错误答案是 10 ÷ (3 − 2) = 10 天，也有不少人猜 9 天。它们都对在「每天净 1 米」，都错在结尾——最后一天是特殊的，爬到井口的蜗牛不会再滑。如果孩子答出了 8，追问一句<i>「为什么第 8 天晚上它不下滑了？」</i>——能把这一步讲明白，才是真正拿到了这道题的礼物。</p>
+
+      <p>这一期最好的工具是<b>画图</b>：画一张一级一级的「楼梯图」或数轴，一天一格。画到第 8 天时，楼梯冒出了井口——转折一眼就能看见，完全不需要公式。</p>
+
+      <p>孩子做出来了？给他一个大挑战：还是这只蜗牛，井深 <b>20 米</b>，白天爬 <b>5</b> 米、晚上滑 <b>4</b> 米，第几天爬出来？（答案：第 16 天。）</p>
+
+      <p>错过了前两期？回去做做<a href="/zh/weekly-puzzle/chicken-rabbit/">鸡兔同笼</a>和<a href="/zh/weekly-puzzle/bikes-and-trikes/">自行车与三轮车</a>。想先练练基本功，去看看<a href="/zh/learn/">免费的乘法启蒙课</a>，下周同一时间来看第 4 期。</p>
+    </div>
+
+    <p class="post-back post-back-bottom"><a class="back-btn" href="/zh/weekly-puzzle/"><span class="back-avatar" aria-hidden="true"><img src="/img/tangyuan_small.png" alt=""></span><span class="back-arrow" aria-hidden="true">←</span>跟着汤圆回每周趣题</a></p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 汤圆数学 · 免费练习、无广告、无追踪</span>
+    <span>
+      <a href="/zh/pricing/">定价</a>
+      <a href="/zh/faq/">常见问题</a>
+      <a href="/zh/about/">关于</a>
+      <a href="/zh/privacy/">隐私</a>
+      <a href="/zh/terms/">条款</a>
+      <a href="/zh/refund/">退款政策</a>
+      <a href="mailto:hi@tangyuanmath.com">联系我们</a>
+      <a href="/en/weekly-puzzle/snail-in-the-well/" lang="en">EN</a>
+    </span>
+  </div>
+</footer>
+
+<script src="/js/puzzle.js?v=20261117a" defer></script>
+<script src="/js/header.js?v=20261023a" defer></script>
+<script src="/js/auth-modal.js?v=20261127a" defer></script>
+</body>
+</html>

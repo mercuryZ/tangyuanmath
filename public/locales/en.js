@@ -49,7 +49,7 @@ window.TM_I18N.en = {
   'home.mistakes.cta': 'Review Mistakes →',
   'home.puzzle.title': 'Weekly Puzzle',
   'home.puzzle.chip': 'This week',
-  'home.puzzle.desc': '9 vehicles, 21 wheels — how many bicycles, how many tricycles? Last week\u2019s classic in a new costume.',
+  'home.puzzle.desc': 'A 10-foot well: up 3 by day, down 2 by night. On which day does the snail get out?',
   'home.puzzle.cta': 'Try this week\u2019s puzzle →',
   'home.versus.title': 'Race a Friend',
   'home.versus.desc': 'Members only. Same questions, same clock — try 3 days for $1.',

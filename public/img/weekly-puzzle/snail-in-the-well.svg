@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="A snail climbing inside a stone well 10 feet deep, a sign showing up 3 by day and down 2 by night, with Tangyuan cheering nearby">
+  <defs>
+    <pattern id="pzw" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2.2" fill="#F2555A" opacity="0.10"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="675" fill="#FFF7F2"/>
+  <rect width="1200" height="675" fill="url(#pzw)"/>
+
+  <!-- 地面 -->
+  <rect y="560" width="1200" height="115" fill="#FCE9DF"/>
+
+  <!-- 井（剖面图）：井身、井台、井内壁刻度 -->
+  <g>
+    <!-- 井身 -->
+    <rect x="170" y="160" width="300" height="455" rx="14" fill="#fff" stroke="#F2555A" stroke-width="8"/>
+    <!-- 井内腔 -->
+    <rect x="196" y="172" width="248" height="416" fill="#FFF3EC"/>
+    <!-- 井口两块压顶石 -->
+    <rect x="146" y="134" width="58" height="40" rx="10" fill="#fff" stroke="#F2555A" stroke-width="7"/>
+    <rect x="436" y="134" width="58" height="40" rx="10" fill="#fff" stroke="#F2555A" stroke-width="7"/>
+    <!-- 深度刻度（每格 1 米） -->
+    <g stroke="#F2A99B" stroke-width="3" stroke-linecap="round">
+      <line x1="196" y1="545" x2="218" y2="545"/>
+      <line x1="196" y1="502" x2="218" y2="502"/>
+      <line x1="196" y1="459" x2="218" y2="459"/>
+      <line x1="196" y1="416" x2="218" y2="416"/>
+      <line x1="196" y1="373" x2="218" y2="373"/>
+      <line x1="196" y1="330" x2="218" y2="330"/>
+      <line x1="196" y1="287" x2="218" y2="287"/>
+      <line x1="196" y1="244" x2="218" y2="244"/>
+      <line x1="196" y1="215" x2="218" y2="215"/>
+    </g>
+  </g>
+
+  <!-- 太阳（白天） -->
+  <g transform="translate(106 108)" fill="none" stroke="#F5A623" stroke-width="5" stroke-linecap="round">
+    <circle r="24" fill="#FFF7F2"/>
+    <g stroke-width="5">
+      <line x1="0" y1="-34" x2="0" y2="-44"/>
+      <line x1="0" y1="34" x2="0" y2="44"/>
+      <line x1="-34" y1="0" x2="-44" y2="0"/>
+      <line x1="34" y1="0" x2="44" y2="0"/>
+      <line x1="24" y1="-24" x2="31" y2="-31"/>
+      <line x1="-24" y1="-24" x2="-31" y2="-31"/>
+      <line x1="24" y1="24" x2="31" y2="31"/>
+      <line x1="-24" y1="24" x2="-31" y2="31"/>
+    </g>
+  </g>
+
+  <!-- 月亮和星星（夜晚） -->
+  <g transform="translate(560 96)">
+    <path d="M 12 -26 A 26 26 0 1 0 26 12 A 20 20 0 1 1 12 -26 Z" fill="#FFF7F2" stroke="#F2A99B" stroke-width="5" stroke-linejoin="round"/>
+    <g fill="#F5A623">
+      <path d="M 52 -18 l 4 10 11 2 -8 8 2 11 -9 -5 -9 5 2 -11 -8 -8 11 -2 z"/>
+      <path d="M 24 30 l 3 8 9 1 -6 7 1 9 -7 -4 -7 4 1 -9 -6 -7 9 -1 z" opacity="0.85"/>
+    </g>
+  </g>
+
+  <!-- 蜗牛：白天爬到刻度附近，仰头看井口 -->
+  <g transform="translate(320 548)">
+    <!-- 身体：头在左边高高抬起 -->
+    <path d="M -96 12 L 96 12 Q 110 12 110 0 Q 110 -12 96 -12 L -28 -12 Q -52 -12 -64 -38 Q -70 -52 -82 -50 Q -94 -48 -92 -32 Q -90 -14 -96 12 Z"
+          fill="#fff" stroke="#F2555A" stroke-width="7" stroke-linejoin="round"/>
+    <!-- 眼睛触角 -->
+    <g fill="none" stroke="#F2555A" stroke-width="5" stroke-linecap="round">
+      <path d="M -86 -48 L -98 -72"/>
+      <path d="M -74 -50 L -66 -76"/>
+    </g>
+    <g fill="#5D3A3A">
+      <circle cx="-98" cy="-72" r="4.5"/>
+      <circle cx="-66" cy="-76" r="4.5"/>
+    </g>
+    <!-- 微笑 -->
+    <path d="M -86 -34 Q -80 -29 -73 -33" fill="none" stroke="#5D3A3A" stroke-width="3" stroke-linecap="round"/>
+    <!-- 壳：螺旋纹 -->
+    <g transform="translate(38 -48)">
+      <circle r="42" fill="#fff" stroke="#F2555A" stroke-width="8"/>
+      <path d="M -22 0 A 22 22 0 1 1 2 21" fill="none" stroke="#F2555A" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="0" cy="0" r="6" fill="#F2555A"/>
+    </g>
+  </g>
+
+  <!-- 计数牌：井深 10 · 白天 +3 · 晚上 −2（只用图形和数字，中英页面共用） -->
+  <g>
+    <rect x="856" y="88" width="272" height="216" rx="24" fill="#fff" stroke="#F2555A" stroke-width="6"/>
+    <path d="M 890 302 L 862 352 L 926 306 Z" fill="#fff" stroke="#F2555A" stroke-width="6" stroke-linejoin="round"/>
+    <!-- 第一行：井图标 + 10 -->
+    <g transform="translate(890 136)" fill="none" stroke="#F2555A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M -16 -12 L -16 12 M 16 -12 L 16 12"/>
+      <path d="M -20 -12 L 20 -12"/>
+      <rect x="-22" y="-20" width="44" height="8" rx="3"/>
+    </g>
+    <text x="1012" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="bold" fill="#D93B47" text-anchor="middle">10</text>
+    <!-- 第二行：太阳 + 上箭头 +3 -->
+    <g transform="translate(890 204)">
+      <g fill="none" stroke="#F5A623" stroke-width="3.5" stroke-linecap="round">
+        <circle r="10" fill="#FFF7F2"/>
+        <line x1="0" y1="-14" x2="0" y2="-18"/>
+        <line x1="0" y1="14" x2="0" y2="18"/>
+        <line x1="-14" y1="0" x2="-18" y2="0"/>
+        <line x1="14" y1="0" x2="18" y2="0"/>
+        <line x1="10" y1="-10" x2="13" y2="-13"/>
+        <line x1="-10" y1="-10" x2="-13" y2="-13"/>
+        <line x1="10" y1="10" x2="13" y2="13"/>
+        <line x1="-10" y1="10" x2="-13" y2="13"/>
+      </g>
+      <g fill="none" stroke="#F2555A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 34 10 L 34 -10"/>
+        <path d="M 26 -2 L 34 -10 L 42 -2"/>
+      </g>
+    </g>
+    <text x="1012" y="220" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="bold" fill="#D93B47" text-anchor="middle">+3</text>
+    <!-- 第三行：月亮 + 下箭头 −2 -->
+    <g transform="translate(890 272)">
+      <path d="M 4 -12 A 12 12 0 1 0 12 5 A 9 9 0 1 1 4 -12 Z" fill="#FFF7F2" stroke="#F2A99B" stroke-width="3.5" stroke-linejoin="round"/>
+      <g fill="none" stroke="#F2555A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 34 -10 L 34 10"/>
+        <path d="M 26 2 L 34 10 L 42 2"/>
+      </g>
+    </g>
+    <text x="1012" y="288" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="bold" fill="#D93B47" text-anchor="middle">−2</text>
+  </g>
+
+  <!-- 汤圆在井口加油 -->
+  <g transform="translate(1000 430)">
+    <path d="M -80 -34 Q -116 -62 -150 -58" fill="none" stroke="#F2555A" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="-150" cy="-58" r="17" fill="#fff" stroke="#F2555A" stroke-width="6"/>
+    <circle cx="0" cy="70" r="118" fill="#fff" stroke="#F2555A" stroke-width="8"/>
+    <circle cx="-42" cy="34" r="11" fill="#5D3A3A"/>
+    <circle cx="42" cy="34" r="11" fill="#5D3A3A"/>
+    <path d="M -36 84 Q 0 112 36 84" fill="none" stroke="#5D3A3A" stroke-width="9" stroke-linecap="round"/>
+    <ellipse cx="-72" cy="72" rx="12" ry="8" fill="#FFC2CC"/>
+    <ellipse cx="72" cy="72" rx="12" ry="8" fill="#FFC2CC"/>
+  </g>
+
+  <!-- 点缀星星 -->
+  <g fill="#F5A623">
+    <path d="M 680 150 l 8 20 22 3 -16 15 4 21 -18 -10 -18 10 4 -21 -16 -15 22 -3 z"/>
+    <path d="M 745 390 l 6 15 17 2 -12 11 3 16 -14 -7 -14 7 3 -16 -12 -11 17 -2 z" opacity="0.85"/>
+  </g>
+</svg>
