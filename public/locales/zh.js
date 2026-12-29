@@ -137,9 +137,9 @@ window.TM_I18N.zh = {
   'setup.stopwatchDesc': '仅供参考，绝不会结束你的练习。',
   'setup.start': '开始练习',
 
-  'diff.times_tables_10': '乘法表 1–10',
+  'diff.times_tables_10': '乘法表 1–⁠10', /* ⁠ = U+2060 WORD JOINER：防止换行把 1–10 拆成两半 */
   'diffdesc.times_tables_10': '如 7 × 8',
-  'diff.times_tables_12': '乘法表 1–12',
+  'diff.times_tables_12': '乘法表 1–⁠12',
   'diffdesc.times_tables_12': '如 11 × 12',
   'diff.two_by_one': '两位数 × 一位数',
   'diffdesc.two_by_one': '如 34 × 6',

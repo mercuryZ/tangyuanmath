@@ -177,10 +177,12 @@ a.mode-card { text-decoration: none; color: inherit; }
 #diffOptions .opt { min-width: 0; }
 .opt {
   border: 2px solid var(--pink-light); background: var(--cream); color: var(--ink);
-  font: 700 14px/1.3 inherit; padding: 10px 16px; border-radius: 16px; cursor: pointer;
+  /* font 简写不能带 inherit 家族（整条声明无效），拆开写；否则按钮回退浏览器默认字体（更小且不同族） */
+  font-family: inherit; font-size: 15px; font-weight: 700; line-height: 1.3;
+  padding: 10px 16px; border-radius: 16px; cursor: pointer;
   transition: border-color .12s, background .12s;
 }
-.opt small { display: block; font-size: 11.5px; color: var(--ink-soft); font-weight: 600; margin-top: 3px; }
+.opt small { display: block; font-size: 12.5px; color: var(--ink-soft); font-weight: 600; margin-top: 3px; }
 .opt:hover { border-color: var(--pink); }
 .opt[aria-pressed="true"] { border-color: var(--red); background: var(--red-light); color: var(--red-deep); }
 .opt[aria-pressed="true"] small { color: var(--red-deep); }
@@ -244,7 +246,8 @@ a.mode-card { text-decoration: none; color: inherit; }
 .question .eq { color: var(--pink); margin-left: 4px; font-weight: 900; }
 .card input {
   flex: 1; min-width: 0; background: #FFF9F5; border: 2px solid var(--pink-light);
-  border-radius: 12px; color: var(--ink); font: 800 17px inherit; text-align: center;
+  border-radius: 12px; color: var(--ink); text-align: center;
+  font-family: inherit; font-size: 17px; font-weight: 800; /* font 简写不能带 inherit 家族，拆开写 */
   padding: 6px 4px; outline: none; font-variant-numeric: tabular-nums;
   transition: border-color .12s, background .12s;
   -moz-appearance: textfield;
@@ -449,14 +452,16 @@ a.mode-card { text-decoration: none; color: inherit; }
 .race-card .field { margin: 0; }
 .race-code-input {
   width: 100%; max-width: 240px; text-align: center; letter-spacing: .32em;
-  text-transform: uppercase; font: 900 22px/1.2 inherit; color: var(--red-deep);
+  text-transform: uppercase; color: var(--red-deep);
+  font-family: inherit; font-size: 22px; font-weight: 900; line-height: 1.2; /* 拆开写：font 简写不能带 inherit 家族 */
   padding: 12px 10px; border: 2px solid var(--pink-light); border-radius: 14px;
   background: #fff; outline: none;
 }
 .race-code-input:focus { border-color: var(--red); box-shadow: 0 0 0 3px rgba(242, 85, 90, .16); }
 
 .race-code-big {
-  text-align: center; font: 900 40px/1.1 inherit; letter-spacing: .28em;
+  text-align: center; letter-spacing: .28em;
+  font-family: inherit; font-size: 40px; font-weight: 900; line-height: 1.1; /* 拆开写：font 简写不能带 inherit 家族 */
   color: var(--red-deep); padding: 16px 0 6px; text-indent: .28em;
 }
 
@@ -497,7 +502,7 @@ a.mode-card { text-decoration: none; color: inherit; }
   background: var(--cream); border: 2px solid var(--red-light); border-radius: 14px; padding: 9px 14px;
 }
 .rank-row.win { border-color: var(--red); background: var(--red-light); }
-.rank-row .rank-no { font: 900 16px/1 inherit; color: var(--red); text-align: center; }
+.rank-row .rank-no { font-family: inherit; font-size: 16px; font-weight: 900; line-height: 1; color: var(--red); text-align: center; }
 .rank-row .rank-avatar { font-size: 20px; text-align: center; }
 .rank-row .rank-name { font-size: 13.5px; font-weight: 800; color: var(--red-deep); }
 .rank-row .rank-meta { font-size: 12px; font-weight: 700; color: var(--ink-soft); }
@@ -510,9 +515,10 @@ a.mode-card { text-decoration: none; color: inherit; }
 @media (max-width: 640px) {
   .app { padding: 20px 14px 24px; }
   .grid { grid-template-columns: 1fr; }
-  /* 四列仍保持一行：缩小内边距与字号，给标签留出换行空间 */
-  #diffOptions .opt { padding: 9px 8px; font-size: 12.5px; }
-  #diffOptions .opt small { font-size: 11px; }
+  /* 四列仍保持一行：缩小内边距与字号，给标签留出换行空间；
+     keep-all 让「乘法表 1–10」在空格处换行，不把数字拆成两半 */
+  #diffOptions .opt { padding: 9px 6px; font-size: 13.5px; word-break: keep-all; }
+  #diffOptions .opt small { font-size: 12px; }
   .progress-wrap { display: none; }
   .app-header { justify-content: center; text-align: center; }
   .header-actions { justify-content: center; }
