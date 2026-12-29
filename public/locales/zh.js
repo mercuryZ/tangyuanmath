@@ -49,7 +49,7 @@ window.TM_I18N.zh = {
   'home.mistakes.cta': '开始重练 →',
   'home.puzzle.title': '每周趣题',
   'home.puzzle.chip': '本周更新',
-  'home.puzzle.desc': '10 米深的井：白天爬 3 米、晚上滑 2 米——蜗牛第几天爬出来？',
+  'home.puzzle.desc': '锯成 5 段用了 8 分钟，锯成 8 段要几分钟？段数可不等于次数！',
   'home.puzzle.cta': '挑战本周趣题 →',
   'home.versus.title': '和朋友比一场',
   'home.versus.desc': '会员专属。同一套题、同一个倒计时——$1 体验 3 天。',

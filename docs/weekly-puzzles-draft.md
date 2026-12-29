@@ -11,7 +11,7 @@
 >
 > 全部题目数值都已验算。难度与第 1 期相当：小学中高年级，重思路轻计算。
 >
-> **进度**：第 1 期 `chicken-rabbit`（2026-11-17）、第 2 期 `bikes-and-trikes`（2026-11-25，用下面第 1 题）、第 3 期 `snail-in-the-well`（2026-12-10，用下面第 3 题）已上线。原定第 3 期的蜘蛛与甲虫（下面第 2 题）已制作但暂缓发布，页面存档在 `docs/held-weekly-puzzles/spiders-and-beetles/`，恢复发布时复制回 public/ 并重走一遍同步流程。下一期从下面第 4 题（锯木头）起，做完的在题目前记一行「已发布」。 
+> **进度**：第 1 期 `chicken-rabbit`（2026-11-17）、第 2 期 `bikes-and-trikes`（2026-11-25，用下面第 1 题）、第 3 期 `snail-in-the-well`（2026-12-10，用下面第 3 题）、第 4 期 `sawing-the-log`（2026-12-29，用下面第 4 题）已上线。原定第 3 期的蜘蛛与甲虫（下面第 2 题）已制作但暂缓发布，页面存档在 `docs/held-weekly-puzzles/spiders-and-beetles/`，恢复发布时复制回 public/ 并重走一遍同步流程。下一期从下面第 5 题（爸爸和儿子的年龄）起，做完的在题目前记一行「已发布」。 
 
 
 ---
@@ -50,7 +50,7 @@
 - **提示 2**：只要白天能爬到井口，晚上的下滑就不会发生。第 8 天白天它在 7 米处，爬 3 米够不够？
 - **data-config inputs**：第几天爬出 =8 / On day = 8
 
-## 4. 锯木头：段数不等于次数
+## 4. 锯木头：段数不等于次数 — ✅ 已发布（第 4 期，slug `sawing-the-log`，2026-12-29）
 - **slug 建议**：`sawing-the-log`
 - **中文题面**：木匠爷爷把一根木头锯成 5 段，一共用了 8 分钟，每次锯的时间一样长。照这样的速度，把这根木头锯成 8 段要几分钟？
 - **English**: Grandpa the carpenter sawed a log into 5 pieces, and it took him 8 minutes, each cut taking the same time. At that pace, how long would it take him to saw the same log into 8 pieces?

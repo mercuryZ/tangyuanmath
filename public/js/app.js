@@ -437,8 +437,8 @@
     $('footTerms').setAttribute('href', zh ? '/zh/terms/' : '/en/terms/');
     $('learnCourse').setAttribute('href', zh ? '/zh/learn/' : '/en/learn/');
     $('learnPuzzle').setAttribute('href', zh ? '/zh/weekly-puzzle/' : '/en/weekly-puzzle/');
-    // 首页「每周趣题」卡直达本期题目（第 3 期 snail-in-the-well，每期更新这一行）
-    $('cardPuzzle').setAttribute('href', zh ? '/zh/weekly-puzzle/snail-in-the-well/' : '/en/weekly-puzzle/snail-in-the-well/');
+    // 首页「每周趣题」卡直达本期题目（第 4 期 sawing-the-log，每期更新这一行）
+    $('cardPuzzle').setAttribute('href', zh ? '/zh/weekly-puzzle/sawing-the-log/' : '/en/weekly-puzzle/sawing-the-log/');
   }
   function switchLang(lang) {
     TMI18N.setLang(lang);
